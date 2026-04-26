@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "Gamify",
+  "version": "1.0",
+  "action": {
+    "default_popup": "config.html"
+  },
+  "permissions": [
+    "storage",
+    "tabs"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "host_permissions": [
+    "https://www.eliteronix.de/*"
+  ]
+}
